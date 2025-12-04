@@ -1,0 +1,40 @@
+@charset "UTF-8";
+.global-nav__list {
+  display: flex;
+  justify-content: center;
+}
+
+.global-nav__item {
+  position:relative;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: 0.05em;
+  list-style: none;
+}
+
+.global-nav__link {
+  text-decoration: none;
+  color: #030303;
+  padding: 0.8em;
+}
+
+.global-nav__link::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 100%;
+  background: #fff;
+  position: absolute;
+  bottom: -0.5em;
+  transform: scale(0, 1);
+  transition: .3s;
+}
+
+.global-nav__link:hover {
+  color: #fff;
+  background-color: #030303;
+}
+.global-nav__link:hover::after {
+  transform: scale(1,1);
+}
