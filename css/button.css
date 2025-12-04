@@ -1,0 +1,14 @@
+@charset "UTF-8";
+.btn-area {
+  width:150px;
+  height: 60px;
+}
+.btn {
+  border: 1px solid #030303;
+  border-radius: 20px;
+  text-align: center;
+  background-color: #030303;
+  color:#FFF;
+  padding:0.5em;
+  cursor: pointer;
+}
